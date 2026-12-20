@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.wrangler/
+.idea/
+.dev.vars
+*.log
+# generated from modules/*.md by scripts/bundle-modules.mjs
+packages/mcp-server/src/modules.generated.ts
+
+# internal concept notes, not for the public repo
+CONCEPT.md

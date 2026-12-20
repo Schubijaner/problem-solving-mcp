@@ -1,0 +1,24 @@
+{
+  "name": "problem-solving-mcp",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "bundle-modules": "node scripts/bundle-modules.mjs",
+    "dev": "npm run dev -w @problem-solving-mcp/mcp-server",
+    "deploy": "npm run deploy -w @problem-solving-mcp/mcp-server",
+    "typecheck": "npm run bundle-modules && tsc -p packages/core && tsc -p packages/mcp-server",
+    "test": "npm run bundle-modules && vitest run",
+    "test:watch": "npm run bundle-modules && vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

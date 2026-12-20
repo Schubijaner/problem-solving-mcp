@@ -1,0 +1,12 @@
+name = "problem-solving-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+# Only reachable through the website's service binding.
+# For a self-hosted public instance set this to true (or add a route).
+workers_dev = false
+
+[build]
+# Bundles modules/*.md into src/modules.generated.ts before every build/dev run
+command = "node ../../scripts/bundle-modules.mjs"
+watch_dir = "../../modules"
